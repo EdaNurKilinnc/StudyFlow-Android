@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/rounded_dialog_background">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvGorevDialogBaslik"
+        android:text="@string/yapilacaklara_ekle"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tarih"
+        android:textColor="#B3FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText android:inputType="text" android:importantForAutofill="no"
+        android:id="@+id/etGorevGun"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1A1A1A"
+        android:padding="12dp"
+        android:textColor="#FFFFFF"
+        android:hint="@string/orn_pazartesi"
+        android:textColorHint="#66FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/saat_araligi"
+        android:textColor="#B3FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText android:inputType="text" android:importantForAutofill="no"
+        android:id="@+id/etGorevSaat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1A1A1A"
+        android:padding="12dp"
+        android:textColor="#FFFFFF"
+        android:hint="@string/orn_09_00_10_40"
+        android:textColorHint="#66FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/etkinlik_ismi"
+        android:textColor="#B3FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText android:inputType="text" android:importantForAutofill="no"
+        android:id="@+id/etGorevBaslik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1A1A1A"
+        android:padding="12dp"
+        android:textColor="#FFFFFF"
+        android:hint="@string/orn_veri_yapilari"
+        android:textColorHint="#66FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sinif_yer"
+        android:textColor="#B3FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText android:inputType="text" android:importantForAutofill="no"
+        android:id="@+id/etGorevSinif"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1A1A1A"
+        android:padding="12dp"
+        android:textColor="#FFFFFF"
+        android:hint="@string/orn_b_205"
+        android:textColorHint="#66FFFFFF"
+        android:layout_marginBottom="24dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnIptalGorev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/iptal"
+            android:background="?android:attr/selectableItemBackground"
+            android:textColor="#B3FFFFFF"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnEkleGorev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ekle"
+            android:backgroundTint="#7A5CFF"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</LinearLayout>

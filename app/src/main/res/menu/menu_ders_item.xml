@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_yapilacaklara_ekle"
+        android:title="@string/yapilacaklara_ekle" />
+    <item android:id="@+id/action_ders_duzenle" android:title="@string/duzenle" />
+    <item android:id="@+id/action_ders_sil" android:title="@string/sil" />
+</menu>

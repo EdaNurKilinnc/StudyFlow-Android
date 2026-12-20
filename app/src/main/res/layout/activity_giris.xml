@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@drawable/auth_background">
+
+    <!-- ARKA PLAN VİDEO -->
+    <VideoView
+        android:id="@+id/videoViewBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:scaleX="1.6"
+        android:scaleY="1.6"
+        android:translationY="-70dp"
+
+
+        />
+
+    <!-- YARI SAYDAM KATMAN + İÇERİK -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center"
+        android:background="#B8151626">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true" android:clipToPadding="false" android:paddingVertical="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp" android:background="@drawable/auth_panel"
+                android:gravity="center_vertical">
+
+                <!-- Logo -->
+                <ImageView android:contentDescription="@null"
+                    android:layout_width="76dp"
+                    android:layout_height="76dp"
+                    android:src="@drawable/studyflow_brand"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="8dp"/>
+
+                <!-- Başlık -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/giris_yap"
+                    android:textColor="#FFFFFF"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="16dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/studyflow_hesabinla_planlarina_don"
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="16sp"
+                    android:gravity="center"
+                    android:layout_marginBottom="24dp" />
+
+                <!-- Email Input -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:hint="@string/e_posta_adresi"
+                    app:hintEnabled="true"
+                    app:boxBackgroundMode="filled"
+                    app:boxBackgroundColor="#2D2D3A"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="2dp"
+                    app:boxStrokeColor="#C6BEFF"
+                    app:hintTextColor="#FFFFFF"
+                    app:hintTextAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                    app:startIconDrawable="@android:drawable/ic_dialog_email"
+                    app:startIconTint="#C6BEFF"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textEmailAddress"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#80FFFFFF"
+                        android:paddingTop="24dp"
+                        android:paddingBottom="12dp"
+                        android:textSize="16sp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Şifre Input -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    android:hint="@string/sifre"
+                    app:hintEnabled="true"
+                    app:boxBackgroundMode="filled"
+                    app:boxBackgroundColor="#2D2D3A"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp"
+                    app:boxStrokeWidth="0dp"
+                    app:boxStrokeWidthFocused="2dp"
+                    app:boxStrokeColor="#C6BEFF"
+                    app:hintTextColor="#FFFFFF"
+                    app:hintTextAppearance="@style/TextAppearance.MaterialComponents.Body1"
+                    app:startIconDrawable="@android:drawable/ic_lock_lock"
+                    app:startIconTint="#C6BEFF"
+                    app:endIconMode="password_toggle"
+                    app:endIconTint="#C6BEFF"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etSifre"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPassword"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#80FFFFFF"
+                        android:paddingTop="24dp"
+                        android:paddingBottom="12dp"
+                        android:textSize="16sp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGiris"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="@string/giris_yap"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#7355E8"
+                    app:cornerRadius="12dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnKayitEkrani"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/hesap_olustur"
+                    android:textColor="#C6BEFF"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+</FrameLayout>

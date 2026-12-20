@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.StudyFlow.Auth" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#151626</item>
+        <item name="android:statusBarColor">#604D99</item>
+        <item name="android:navigationBarColor">#151626</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">#9B87FF</item>
+        <item name="colorOnPrimary">#151626</item>
+    </style>
+    <style name="Theme.StudyFlow.Starting" parent="Theme.StudyFlow.Auth"/>
+</resources>

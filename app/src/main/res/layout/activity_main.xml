@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- ANA İÇERİK + ARKA PLAN VİDEO -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- ARKA PLAN VİDEO -->
+        <VideoView
+            android:id="@+id/homeVideo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleX="1.8"
+            android:scaleY="1.8" />
+
+        <!-- VİDEONUN ÜSTÜNE BİNECEK İÇERİK -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="#80000000">   <!-- hafif karartma -->
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:background="@drawable/toolbar_background"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="16dp"
+                app:title="StudyFlow"
+                app:titleTextColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/tvHomeSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="8dp"
+                android:textColor="#D3D3E8"
+                android:textSize="14sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDersProgrami"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="24dp"
+                android:gravity="center">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnOdaklanma"
+                    style="@style/Widget.MaterialComponents.Button"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:elevation="8dp"
+                    android:insetLeft="0dp"
+                    android:insetTop="0dp"
+                    android:insetRight="0dp"
+                    android:insetBottom="0dp"
+                    android:text="@string/odak_dakika"
+                    android:textColor="#FFFFFF"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#7A5CFF"
+                    app:cornerRadius="40dp"
+                    android:layout_gravity="center" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- SAĞDAN AÇILAN NOT ÇEKMECESİ -->
+    <LinearLayout
+        android:layout_width="340dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#151626"
+        android:padding="16dp"
+        android:layout_gravity="end">
+
+        <TextView
+            android:id="@+id/tvDrawerTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/notlarim"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvDrawerSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="#BFC1D5"
+            android:layout_marginBottom="12dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="@string/ara"
+            android:textColorHint="#BFC1D5"
+            app:boxBackgroundColor="#26273A"
+            app:boxStrokeColor="#9B87FF"
+            app:hintTextColor="#C6BEFF">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDrawerSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:inputType="text"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#BFC1D5" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/groupTaskFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            app:checkedChip="@id/chipTaskAll">
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipTaskAll"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/tumu" android:textColor="@color/chip_text_color" app:chipBackgroundColor="@color/chip_background_color" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipTaskOpen"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/bekleyen" android:textColor="@color/chip_text_color" app:chipBackgroundColor="@color/chip_background_color" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipTaskDone"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/biten" android:textColor="@color/chip_text_color" app:chipBackgroundColor="@color/chip_background_color" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:id="@+id/layoutNoteTitle"
+            android:hint="@string/not_basligi"
+            android:textColorHint="#BFC1D5"
+            app:boxBackgroundColor="#2D2D3A"
+            app:boxStrokeColor="#7A5CFF"
+            app:hintTextColor="#7A5CFF"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNotBaslik"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#BFC1D5" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:id="@+id/layoutNoteContent"
+            android:hint="@string/not_icerigi"
+            android:textColorHint="#BFC1D5"
+            app:boxBackgroundColor="#2D2D3A"
+            app:boxStrokeColor="#7A5CFF"
+            app:hintTextColor="#7A5CFF"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNotIcerik"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="3"
+                android:gravity="top"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#BFC1D5" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNotKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="@string/kaydet"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            app:backgroundTint="#7A5CFF"
+            app:cornerRadius="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvDrawerEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:gravity="center"
+            android:textColor="#BFC1D5"
+            android:text="@string/henuz_kayit_yok" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvNotlar"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+</androidx.drawerlayout.widget.DrawerLayout>

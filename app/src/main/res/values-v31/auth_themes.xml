@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.StudyFlow.Starting" parent="Theme.StudyFlow.Auth">
+        <item name="android:windowSplashScreenBackground">#151626</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/studyflow_brand</item>
+    </style>
+</resources>

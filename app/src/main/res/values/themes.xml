@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.UygulamaOdev5" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.UygulamaOdev5" parent="Base.Theme.UygulamaOdev5" />
+
+    <style name="CustomPopupTheme" parent="ThemeOverlay.Material3.Dark">
+        <!-- Popup Window Background -->
+        <item name="android:popupBackground">@drawable/menu_background</item>
+        <!-- Text Styling -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <!-- Ensure background color context matches -->
+        <item name="android:colorBackground">#1E1E2E</item>
+    </style>
+</resources>

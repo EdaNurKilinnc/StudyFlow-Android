@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="5dp"
+    android:background="@drawable/studyflow_item_background"
+    android:gravity="center_vertical">
+    
+    <!-- CheckBox eklendi -->
+    <CheckBox
+        android:id="@+id/cbNotTamamlandi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:buttonTint="#7A5CFF"
+        android:layout_marginEnd="8dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNotBaslik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/baslik"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvNotIcerik"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/icerik"
+            android:textColor="#B3FFFFFF"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvNotTarih"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ornek_not_tarihi"
+            android:textColor="#B3FFFFFF"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+    <ImageButton
+        android:id="@+id/btnNotMenu"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/not_islemleri"
+        android:src="@drawable/ic_sf_more"
+        app:tint="#C5B9FF" />
+
+</LinearLayout>

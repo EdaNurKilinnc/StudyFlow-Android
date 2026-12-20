@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/studyflow_sheet_background" android:fillViewport="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <View android:layout_width="42dp" android:layout_height="4dp" android:layout_gravity="center_horizontal" android:layout_marginBottom="18dp" android:background="#74748B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/calisma_alanin" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvSheetSummary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_marginBottom="16dp" android:textColor="#A9A9C3" android:textSize="14sp" />
+        <LinearLayout android:id="@+id/rowNotes" android:layout_width="match_parent" android:layout_height="72dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:padding="11dp" android:background="@drawable/studyflow_icon_tile" android:src="@drawable/ic_sf_notes" android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/notlar" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/notlarini_olustur_ara_ve_duzenle" android:textColor="#B9BAD0" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:layout_width="24dp" android:layout_height="wrap_content" android:gravity="center" android:text="@string/ileri_isareti" android:textColor="#A99AFF" android:textSize="25sp" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rowCourses" android:layout_width="match_parent" android:layout_height="72dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:padding="11dp" android:background="@drawable/studyflow_icon_tile" android:src="@drawable/ic_sf_calendar" android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ders_programi" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ders_ekle_ve_programini_duzenle" android:textColor="#B9BAD0" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:layout_width="24dp" android:layout_height="wrap_content" android:gravity="center" android:text="@string/ileri_isareti" android:textColor="#A99AFF" android:textSize="25sp" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rowTasks" android:layout_width="match_parent" android:layout_height="72dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:padding="11dp" android:background="@drawable/studyflow_icon_tile" android:src="@drawable/ic_sf_tasks" android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/yapilacaklar" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/gorevlerini_takip_et" android:textColor="#B9BAD0" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:layout_width="24dp" android:layout_height="wrap_content" android:gravity="center" android:text="@string/ileri_isareti" android:textColor="#A99AFF" android:textSize="25sp" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rowProfile" android:layout_width="match_parent" android:layout_height="72dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:padding="11dp" android:background="@drawable/studyflow_icon_tile" android:src="@drawable/ic_sf_profile" android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/kisisel_bilgiler" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hesabini_ve_profilini_yonet" android:textColor="#B9BAD0" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:layout_width="24dp" android:layout_height="wrap_content" android:gravity="center" android:text="@string/ileri_isareti" android:textColor="#A99AFF" android:textSize="25sp" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/rowLogout" android:layout_width="match_parent" android:layout_height="72dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="46dp" android:layout_height="46dp" android:padding="11dp" android:background="@drawable/studyflow_icon_tile" android:src="@drawable/ic_sf_logout" android:importantForAccessibility="no" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cikis_yap_2" android:textColor="#FFA3AD" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/oturumunu_guvenle_kapat" android:textColor="#B9BAD0" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:layout_width="24dp" android:layout_height="wrap_content" android:gravity="center" android:text="@string/ileri_isareti" android:textColor="#A99AFF" android:textSize="25sp" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

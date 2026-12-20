@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="5dp"
+    android:background="@drawable/studyflow_item_background"
+    android:gravity="center_vertical">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvDersAdi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ders_adi"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"/>
+
+        <TextView
+            android:id="@+id/tvDersGunSaat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/gun_saat"
+            android:textColor="#B3FFFFFF"/>
+
+        <TextView
+            android:id="@+id/tvDersSinif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sinif"
+            android:textColor="#B3FFFFFF"/>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/btnDersMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_sf_more"
+        android:padding="8dp"
+        android:contentDescription="@string/menu" />
+
+</LinearLayout>
